@@ -1,0 +1,6 @@
+{
+  "name": "Interactive World Map and GeoJSON Viewer",
+  "description": "Interactive world map and GeoJSON viewer with layers, filtering, and custom controls",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+{
+  "collections": {
+    "layers": {
+      "schema": {
+        "id": "string",
+        "name": "string",
+        "nameAr": "string",
+        "data": "map",
+        "visible": "boolean",
+        "color": "string",
+        "borderColor": "string",
+        "weight": "number",
+        "opacity": "number",
+        "fillOpacity": "number",
+        "radius": "number",
+        "showLabels": "boolean",
+        "labelField": "string",
+        "createdTime": "number"
+      }
+    }
+  }
+}
